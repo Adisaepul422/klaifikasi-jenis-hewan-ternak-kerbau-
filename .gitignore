@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+*.egg-info/
+
+# Dataset (terlalu besar untuk masuk repo, lihat README untuk cara menyiapkannya)
+dataset/
+archive.zip
+
+# Model besar (opsional, lihat README jika ingin tetap commit model)
+# model/*.h5
+
+# Hasil upload user saat runtime
+static/uploads/*
+!static/uploads/.gitkeep
+
+# Grafik hasil training
+model/training_history.png
+
+# Environment & IDE
+.env
+.vscode/
+.idea/
+.DS_Store
+
+# Flask
+instance/
+*.log
